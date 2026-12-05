@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kebijakan Privasi — Ronkopi</title>
+  <style>
+    :root {
+      --brand: #35B4C4;
+      --paper: #FBF6EC;
+      --surface: #FFFDF9;
+      --ink: #1A1412;
+      --muted: #5C4F47;
+      --oat: #EFE5D1;
+      --accent: #C43C1E;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 56px;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .header {
+      background: var(--brand);
+      border: 2.5px solid var(--ink);
+      border-radius: 16px;
+      box-shadow: 4px 4px 0 var(--ink);
+      padding: 24px 22px;
+      margin-bottom: 20px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--ink);
+      color: var(--brand);
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      padding: 4px 10px;
+      border-radius: 7px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 26px;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .card {
+      background: var(--surface);
+      border: 2px solid var(--ink);
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 var(--ink);
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 17px;
+      font-weight: 900;
+      letter-spacing: -0.01em;
+    }
+    p { margin: 0 0 10px; font-size: 14.5px; color: var(--ink); }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 6px 0 0;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 6px;
+      font-size: 14.5px;
+    }
+    .highlight {
+      background: var(--oat);
+      border: 1.5px solid var(--ink);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+    footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 24px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <span class="badge">Ronkopi • com.qraha.ronkopi</span>
+      <h1>Kebijakan Privasi (Privacy Policy)</h1>
+      <p class="meta">Terakhir diperbarui: 5 Desember 2026</p>
+    </header>
+
+    <section class="card">
+      <h2>1. Pendahuluan</h2>
+      <p>
+        Selamat datang di <strong>Ronkopi</strong>. Privasi kamu sangat penting bagi kami.
+        Kebijakan Privasi ini menjelaskan data apa saja yang dikumpulkan saat kamu menggunakan
+        aplikasi Ronkopi, bagaimana data tersebut digunakan, serta hak kamu untuk mengelola dan
+        menghapus data akunmu.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. Data yang Kami Kumpulkan</h2>
+      <ul>
+        <li>
+          <strong>Informasi Akun (Autentikasi):</strong> Alamat email yang kamu daftarkan melalui
+          email/password atau Google Sign-In untuk keperluan login, keamanan akun, dan reset password.
+          Email tidak pernah ditampilkan kepada pengguna lain.
+        </li>
+        <li>
+          <strong>Identitas Anonim Publik:</strong> Nama alias acak (<em>anon handle</em>) dan
+          avatar otomatis yang tampil pada cerita kopi, tanggapan, level, badge, dan papan peringkat.
+        </li>
+        <li>
+          <strong>Lokasi Perangkat (GPS):</strong> Digunakan hanya dengan izin kamu untuk menampilkan
+          posisimu di peta spot kopi dan membantu menandai lokasi kedai saat membuat cerita.
+          Kami tidak melacak lokasi di latar belakang.
+        </li>
+        <li>
+          <strong>Foto &amp; Konten Ulasan:</strong> Foto, rating, stiker, tag fasilitas, ulasan,
+          tanggapan, reaksi, dan daftar wishlist ("Mau Kesini") yang kamu kirim secara sukarela.
+          Foto yang diunggah dikompresi terlebih dahulu dan metadata EXIF (termasuk koordinat kamera)
+          dihapus sebelum dikirim ke server.
+        </li>
+        <li>
+          <strong>Token Perangkat (Push Notification):</strong> Token Firebase Cloud Messaging (FCM)
+          disimpan untuk mengirimkan notifikasi saat seseorang menyukai atau menanggapi ceritamu.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Penggunaan &amp; Layanan Pihak Ketiga</h2>
+      <p>Data yang dikumpulkan digunakan semata-mata untuk mengoperasikan fitur inti Ronkopi, menjaga keamanan komunitas (moderasi laporan), dan mengirimkan notifikasi yang relevan. Kami <strong>tidak menjual</strong> data pribadimu kepada pihak ketiga.</p>
+      <p>Ronkopi menggunakan layanan infrastruktur tepercaya berikut:</p>
+      <ul>
+        <li><strong>Supabase:</strong> Autentikasi pengguna, basis data, penyimpanan foto, dan sinkronisasi realtime.</li>
+        <li><strong>Google Sign-In &amp; Firebase Cloud Messaging (Google LLC):</strong> Login akun Google dan pengiriman notifikasi push.</li>
+        <li><strong>OpenStreetMap:</strong> Menampilkan ubin peta (<em>map tiles</em>) lokasi tempat kopi.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Penyimpanan &amp; Penghapusan Akun (Account Deletion)</h2>
+      <p>
+        Kamu memiliki kendali penuh atas akun dan datamu. Kamu dapat menghapus akun beserta seluruh
+        data terkait (profil, cerita kopi, tanggapan, reaksi, notifikasi, wishlist, dan token perangkat)
+        secara permanen kapan saja langsung dari dalam aplikasi:
+      </p>
+      <div class="highlight">
+        <strong>Cara Hapus Akun di Aplikasi:</strong><br />
+        Buka aplikasi <strong>Ronkopi</strong> &rarr; tab <strong>Profil</strong> &rarr; ketuk tombol
+        <strong>Hapus Akun Permanen</strong> &rarr; konfirmasi penghapusan.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>5. Privasi Anak</h2>
+      <p>
+        Layanan Ronkopi tidak ditujukan untuk anak di bawah usia 13 tahun. Jika kami mengetahui
+        adanya pengumpulan data dari anak di bawah usia tersebut tanpa izin orang tua/wali, kami
+        akan segera menghapus data tersebut.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>6. Perubahan Kebijakan &amp; Kontak</h2>
+      <p>
+        Kami dapat memperbarui Kebijakan Privasi ini sewaktu-waktu jika ada penambahan fitur baru.
+        Tanggal pembaruan terbaru akan selalu tertera di bagian atas halaman ini.
+      </p>
+      <p>
+        Jika kamu memiliki pertanyaan terkait privasi atau permintaan penghapusan data, hubungi tim
+        Ronkopi melalui email dukungan resmi yang tertera pada halaman Google Play Store aplikasi
+        <strong>Ronkopi</strong>.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Ronkopi (com.qraha.ronkopi). Seluruh hak cipta dilindungi.
+    </footer>
+  </main>
+</body>
+</html>
